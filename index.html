@@ -8,85 +8,94 @@
 </head>
 <body>
 
-  <!-- Floating color blobs -->
   <div class="floating-circle circle1"></div>
   <div class="floating-circle circle2"></div>
   <div class="floating-circle circle3"></div>
-  <!-- Navbar -->
+  
   <header>
     <h1 class="logo">Prathmesh</h1>
     <nav>
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#Skill">Skill</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <!-- Color buttons -->
     <div class="color-buttons">
-      <button data-color="#38bdf8">Blue</button>
-      <button data-color="#f97316">Orange</button>
-      <button data-color="#a855f7">Purple</button>
+      <button data-color="#38bdf8" title="Blue Theme"></button>
+      <button data-color="#f97316" title="Orange Theme"></button>
+      <button data-color="#a855f7" title="Purple Theme"></button>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      
-       <div class="profile-pic">
-       <img src="assetes/prathmesh.jpg" alt="Profile Picture">
-       </div>
-      
-      <h2>Hello, I'm <span class="highlight">Prathmesh</span></h2>
-      <p class="typing">Frontend Developer | Data Anylyst | IT Student | Bussines Ethics</p>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="hidden">
-    <h2>About Me</h2>
-    <div class="card">
-      <p>I am a data enthusiast skilled in data analysis and predictive insights.
-With expertise in frontend development (HTML, CSS, JS), I create engaging user experiences.
-I work with DBMS, Power BI, and Tableau to turn raw data into clear business intelligence.
-My approach blends creativity, analytics, and ethical responsibility in decision-making.
-I aim to deliver impactful solutions that bridge technology and business strategy.</p>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="hidden">
-    <h2>Projects</h2>
-    <div class="projects-container">
-      <div class="card project-card">
-        <img src="assetes/project1.png" alt="Project 1">
-        <h3>Portfolio Website</h3>
-        <p>Responsive portfolio with animations and glassmorphism design.</p>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="profile-pic">
+          <img src="assetes/prathmesh.jpg" alt="Profile Picture">
+        </div>
+        <h2>Hello, I'm <span class="highlight">Prathmesh</span></h2>
+        <p class="typing">Frontend Developer | Data Analyst | IT Student | Business Ethics</p>
       </div>
-      <div class="card project-card">
-        <img src="assetes/project2.png" alt="Project 2">
-        <h3></h3>
-        <p>I am currently working on a Storage Tiering Project. The goal of this project is to study various data access patterns, classify them, and design a storage mechanism that automatically moves data across different hardware tiers (such as SSD, HDD, and cloud storage) based on factors like access frequency, latency requirements, and cost efficiency.</p>
+    </section>
+
+    <section id="about" class="hidden">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>I am a data enthusiast skilled in data analysis and predictive insights. With expertise in frontend development (HTML, CSS, JS), I create engaging user experiences. I work with DBMS, Power BI, and Tableau to turn raw data into clear business intelligence. My approach blends creativity, analytics, and ethical responsibility in decision-making. I aim to deliver impactful solutions that bridge technology and business strategy.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="hidden">
-    <h2>Contact</h2>
-    <div class="card">
-      <p>Email: <a href="mailto:yourname@email.com">pratham.uttarwar@email.com</a></p>
-      <p>LinkedIn: <a href="#">https://www.linkedin.com/in/prathmesh-uttarwar-1722112b7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</a></p>
-    </div>
-  </section>
+    <section id="Skill" class="hidden">
+        <h2>My Skills</h2>
+        <div class="card skills-card">
+            <div class="animated-lines"></div>
+            
+            <div class="skills-grid">
+                <div class="skill-item"><span>HTML</span></div>
+                <div class="skill-item"><span>CSS</span></div>
+                <div class="skill-item"><span>JavaScript</span></div>
+                <div class="skill-item"><span>Power BI</span></div>
+                <div class="skill-item"><span>Tableau</span></div>
+                <div class="skill-item"><span>DBMS & SQL</span></div>
+                <div class="skill-item"><span>Data Analysis</span></div>
+                <div class="skill-item"><span>Python</span></div>
+            </div>
+        </div>
+    </section>
 
-  <!-- Footer -->
+    <section id="projects" class="hidden">
+      <h2>Projects</h2>
+      <div class="projects-container">
+        <div class="card project-card">
+          <img src="assetes/project1.png" alt="Project 1">
+          <h3>Portfolio Website</h3>
+          <p>Responsive portfolio with animations and a glassmorphism design, showcasing skills and projects effectively.</p>
+        </div>
+        <div class="card project-card">
+           <img src="assetes/project2.png" alt="Project 2">
+          <h3>Storage Tiering System</h3>
+          <p>Currently designing a storage mechanism that automatically moves data across SSD, HDD, and cloud tiers based on access patterns to optimize cost and performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="hidden">
+      <h2>Contact Me</h2>
+      <div class="card">
+        <p>Feel free to reach out!</p>
+        <p>Email: <a href="mailto:pratham.uttarwar@email.com">pratham.uttarwar@email.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/prathmesh-uttarwar-1722112b7" target="_blank">View Profile</a></p>
+      </div>
+    </section>
+  </main>
+
   <footer>
     <p>© 2025 Prathmesh. All rights reserved.</p>
   </footer>
-
+ 
   <script src="script.js"></script>
 </body>
 </html>
